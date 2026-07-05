@@ -1,0 +1,6 @@
+{
+  "name": "Vivah-Sync",
+  "description": "An elegant wedding event timeline and itinerary planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
